@@ -1,5 +1,6 @@
 
 # Small Business Loan Portfolio Analysis
+[![Watch my Capstone Presentation](https://i.ytimg.com/vi/Q-rhrb1pG0M/hqdefault.jpg)](https://youtu.be/Q-rhrb1pG0M)
 
 ## Project Overview
 
