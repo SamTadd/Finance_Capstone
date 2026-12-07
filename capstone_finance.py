@@ -1,4 +1,18 @@
+"""
+ISM2411 Capstone - Small Business Loan Portfolio Analysis
+Author: Sam Tadd
+Date: December 6, 2026
 
+Business Questions:
+1. Which industries have the highest loan default rates?
+2. How do credit scores relate to loan default risk?
+3. Which industries generate the most profit?
+4. How are loans distributed across different loan statuses?
+
+AI Disclosure: I used ChatGPT for Python syntax,
+troubleshooting, data analysis, chart creation,
+report writing, and presentation preparation.
+"""
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
