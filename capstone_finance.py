@@ -113,6 +113,7 @@ plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
 plt.savefig("charts/default_rates.png", dpi=300)
 plt.close()
+# Finding: Restaurants had the highest default rate at 19.88%.
 
 # Question 2: Credit score and default risk
 df["credit_group"] = pd.cut(
@@ -137,6 +138,7 @@ plt.xticks(rotation=0)
 plt.tight_layout()
 plt.savefig("charts/credit_score_risk.png", dpi=300)
 plt.close()
+# Finding: Default rates ranged from 27.86% for scores below 600 to 3.39% for scores of 740 or higher.
 
 # Question 3: Total profit by industry
 industry_profit = (
@@ -160,6 +162,7 @@ plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
 plt.savefig("charts/industry_profit.png", dpi=300)
 plt.close()
+# Finding: Technology earned $1.92 million, while restaurants lost $4.56 million.
 
 # Question 4: Distribution of loan statuses
 status_counts = df["loan_status"].value_counts()
@@ -182,6 +185,7 @@ plt.ylabel("")
 plt.tight_layout()
 plt.savefig("charts/loan_status.png", dpi=300)
 plt.close()
+# Finding: Most loans were current, accounting for 67.31% of the portfolio.
 
 # Overall portfolio performance
 print("\nTotal Portfolio Profit ($):")
