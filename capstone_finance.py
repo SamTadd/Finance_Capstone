@@ -8,10 +8,6 @@ Business Questions:
 2. How do credit scores relate to loan default risk?
 3. Which industries generate the most profit?
 4. How are loans distributed across different loan statuses?
-
-AI Disclosure: I used ChatGPT for Python syntax,
-troubleshooting, data analysis, chart creation,
-report writing, and presentation preparation.
 """
 import pandas as pd
 import matplotlib.pyplot as plt
