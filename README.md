@@ -55,3 +55,7 @@ The script cleans the dataset, prints the analysis results, and saves four chart
 ## Conclusion
 
 This project demonstrates how Python and data analysis can be used in finance to evaluate lending risk, identify financial patterns, and support business decisions.
+
+## AI Disclosure
+
+I used ChatGPT for Python syntax, troubleshooting, data analysis, chart creation, report writing, and presentation preparation.
